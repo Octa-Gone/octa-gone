@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | OctaGone Premium Electronics</title>
+    <meta name="description" content="Reach out to OctaGone customer support. Send a message, view our shop location in Colombo, or browse our FAQ page.">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="glass-panel">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="logo-brand">
+                <img src="assets/logo.jpg" alt="OctaGone Logo" class="logo-img">
+                <span class="logo-text">OctaGone</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="nav-actions">
+                <a href="cart.html" class="icon-btn" id="cart-toggle" title="View Cart" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+                    </svg>
+                    <span class="badge cart-badge" style="display: none;">0</span>
+                </a>
+
+                <button class="icon-btn" id="theme-toggle" title="Toggle Theme" aria-label="Theme Toggler">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker-title">OCTA PROMOS</div>
+        <div class="ticker" id="ticker-container">
+            <!-- Populated via JavaScript dynamically -->
+        </div>
+    </div>
+
+    <!-- Contact Grid Content -->
+    <main class="container">
+        
+        <div class="contact-grid">
+            
+            <!-- Left: Info & Map -->
+            <div class="contact-details">
+                <div class="contact-info-card glass-panel">
+                    <h3 class="checkout-title" style="border:none; margin-bottom: 20px;">OctaGone Support</h3>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div class="contact-info-text">
+                            <h4>Direct Hotline</h4>
+                            <p>+94 77 123 4567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div class="contact-info-text">
+                            <h4>Support Mail</h4>
+                            <p>support@octagone.lk</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="contact-info-text">
+                            <h4>Showroom Headquarters</h4>
+                            <p>Galle Road, Colombo 03, Sri Lanka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="map-placeholder glass-panel">
+                    <div class="map-glow"></div>
+                    <div class="map-indicator">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        <h5>OctaGone Colombo</h5>
+                        <p style="font-size:0.75rem; color:var(--text-muted);">Galle Road HQ</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div class="checkout-panel glass-panel">
+                <h3 class="checkout-title">Send a Transmission</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input type="text" id="contact-name" required placeholder="Enter full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email" required placeholder="email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" required placeholder="How can we assist you?">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" rows="5" required placeholder="Type your message details here..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit" style="width: 100%;">Transmit Message</button>
+                </form>
+            </div>
+
+            <!-- FAQ Accordion section -->
+            <div class="faq-section" id="faq-section">
+                <div class="faq-title">
+                    <h2 class="section-title" style="justify-content: center;">Frequently Answered Frequencies (FAQ)</h2>
+                    <p class="section-subtitle">Find immediate support protocols below</p>
+                </div>
+                
+                <div class="faq-container">
+                    <!-- Item 1 -->
+                    <div class="faq-item glass-panel">
+                        <div class="faq-header">
+                            <span>How long does domestic shipping take?</span>
+                            <span class="faq-icon">▼</span>
+                        </div>
+                        <div class="faq-body">
+                            <p>For orders inside Sri Lanka, standard delivery takes 2 to 3 business days. Colombo same-day express delivery is available for orders placed before 12:00 PM on weekdays.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="faq-item glass-panel">
+                        <div class="faq-header">
+                            <span>What is your replacement warranty policy?</span>
+                            <span class="faq-icon">▼</span>
+                        </div>
+                        <div class="faq-body">
+                            <p>We provide a 1-Year limited replacement warranty on all our electronic items (wireless chargers, headphones, smartwatches). If a product develops a manufacturing defect, we will exchange it for a brand new unit.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="faq-item glass-panel">
+                        <div class="faq-header">
+                            <span>Are OctaShield cases compatible with MagSafe chargers?</span>
+                            <span class="faq-icon">▼</span>
+                        </div>
+                        <div class="faq-body">
+                            <p>Yes, all OctaShield leather and protective cases are designed with a built-in neodymium magnetic ring that aligns perfectly with MagSafe chargers, mounts, and battery accessories.</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="faq-item glass-panel">
+                        <div class="faq-header">
+                            <span>How do I return an item?</span>
+                            <span class="faq-icon">▼</span>
+                        </div>
+                        <div class="faq-body">
+                            <p>We offer a 14-day return window. If you are not satisfied with your purchase, keep the product in its original packaging and contact our hotline or email support@octagone.lk to initiate a return.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo-text">OctaGone</span>
+                    <p>High-end mobile accessories and electronic accessories designed for digital creators, professionals, and daily adventurers. Engineered with precision.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" title="Facebook">FB</a>
+                        <a href="#" class="social-link" title="Instagram">IG</a>
+                        <a href="#" class="social-link" title="Twitter">TW</a>
+                        <a href="#" class="social-link" title="YouTube">YT</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop Catalog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="shop.html">Chargers & Power</a></li>
+                        <li><a href="shop.html">Audio Gear</a></li>
+                        <li><a href="shop.html">Smart Wearables</a></li>
+                        <li><a href="shop.html">Cases & Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            <span>+94 77 123 4567</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            <span>support@octagone.lk</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span>Colombo, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 OctaGone Electronics. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal JS Logic Link -->
+    <script src="app.js"></script>
+</body>
+</html>

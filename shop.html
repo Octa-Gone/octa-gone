@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Catalog | OctaGone Premium Electronics</title>
+    <meta name="description" content="Browse our collection of premium mobile accessories, high-speed chargers, ANC headphones, sport smartwatches, and leather MagSafe cases at OctaGone.">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="glass-panel">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="logo-brand">
+                <img src="assets/logo.jpg" alt="OctaGone Logo" class="logo-img">
+                <span class="logo-text">OctaGone</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="nav-actions">
+                <a href="cart.html" class="icon-btn" id="cart-toggle" title="View Cart" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+                    </svg>
+                    <span class="badge cart-badge" style="display: none;">0</span>
+                </a>
+
+                <button class="icon-btn" id="theme-toggle" title="Toggle Theme" aria-label="Theme Toggler">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Real-time Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker-title">OCTA TICKER</div>
+        <div class="ticker" id="ticker-container">
+            <!-- Populated via JavaScript dynamically -->
+        </div>
+    </div>
+
+    <!-- Shop Catalog Layout -->
+    <main class="container">
+        <div class="shop-layout">
+            
+            <!-- Sidebar Filters -->
+            <aside class="shop-sidebar glass-panel" aria-label="Catalog Filters">
+                
+                <!-- Filter Section 1: Search Text -->
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Search Catalog</h3>
+                    <div class="shop-search-bar" style="width:100%;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                        <input type="text" id="shop-search-input" placeholder="Type key words...">
+                    </div>
+                </div>
+
+                <!-- Filter Section 2: Categories -->
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Category</h3>
+                    <div class="filter-list">
+                        <label class="filter-label">
+                            <input type="checkbox" value="chargers" class="category-checkbox">
+                            <span>Chargers & Power</span>
+                        </label>
+                        <label class="filter-label">
+                            <input type="checkbox" value="audio" class="category-checkbox">
+                            <span>Audio Systems</span>
+                        </label>
+                        <label class="filter-label">
+                            <input type="checkbox" value="wearables" class="category-checkbox">
+                            <span>Smart Wearables</span>
+                        </label>
+                        <label class="filter-label">
+                            <input type="checkbox" value="cases" class="category-checkbox">
+                            <span>Cases & Protection</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Filter Section 3: Price Limit Slider -->
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Max Price</h3>
+                    <div class="price-range-wrap">
+                        <input type="range" id="price-slider" class="price-slider" min="10" max="200" step="5" value="200">
+                        <div class="price-values">
+                            <span>$10</span>
+                            <span id="price-limit-val" style="color: var(--primary);">$200</span>
+                        </div>
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- Catalog Content -->
+            <section class="catalog-content" aria-label="Products Catalog">
+                
+                <!-- Catalog Header Controls -->
+                <div class="catalog-header">
+                    <span class="catalog-info" id="catalog-result-count">Showing 0 products</span>
+                    <div class="catalog-controls">
+                        <label for="sort-select" style="font-size:0.85rem; font-weight:600; color:var(--text-muted);">Sort By:</label>
+                        <select id="sort-select" class="select-sort" aria-label="Sort products dropdown">
+                            <option value="popular">Popularity</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Average Rating</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="product-grid" id="shop-products-grid" style="margin-bottom: 2rem;">
+                    <!-- Populated dynamically via app.js -->
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo-text">OctaGone</span>
+                    <p>High-end mobile accessories and electronic accessories designed for digital creators, professionals, and daily adventurers. Engineered with precision.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" title="Facebook">FB</a>
+                        <a href="#" class="social-link" title="Instagram">IG</a>
+                        <a href="#" class="social-link" title="Twitter">TW</a>
+                        <a href="#" class="social-link" title="YouTube">YT</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop Catalog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="shop.html">Chargers & Power</a></li>
+                        <li><a href="shop.html">Audio Gear</a></li>
+                        <li><a href="shop.html">Smart Wearables</a></li>
+                        <li><a href="shop.html">Cases & Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            <span>+94 77 123 4567</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            <span>support@octagone.lk</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span>Colombo, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 OctaGone Electronics. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal JS Logic Link -->
+    <script src="app.js"></script>
+</body>
+</html>

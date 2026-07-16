@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | OctaGone Premium Electronics</title>
+    <meta name="description" content="View technical specifications, pricing details, and verified customer reviews for premium OctaGone electronic accessories.">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="glass-panel">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="logo-brand">
+                <img src="assets/logo.jpg" alt="OctaGone Logo" class="logo-img">
+                <span class="logo-text">OctaGone</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="nav-actions">
+                <a href="cart.html" class="icon-btn" id="cart-toggle" title="View Cart" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+                    </svg>
+                    <span class="badge cart-badge" style="display: none;">0</span>
+                </a>
+
+                <button class="icon-btn" id="theme-toggle" title="Toggle Theme" aria-label="Theme Toggler">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Real-time Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker-title">OCTA PROMOS</div>
+        <div class="ticker" id="ticker-container">
+            <!-- Populated via JavaScript dynamically -->
+        </div>
+    </div>
+
+    <!-- Product Details Content -->
+    <main class="container">
+        
+        <!-- Main Product presentation -->
+        <section class="product-detail-layout" aria-label="Product Showcase">
+            
+            <!-- Left Side: Product Images -->
+            <div class="detail-gallery">
+                <div class="detail-main-img glass-panel">
+                    <img id="detail-main-img-element" src="assets/wireless_charger.png" alt="Product Image">
+                </div>
+            </div>
+
+            <!-- Right Side: Product Details -->
+            <div class="detail-content">
+                <span class="detail-cat" id="detail-category">Category</span>
+                <h1 class="detail-title" id="detail-title">Product Title</h1>
+                <div class="detail-price" id="detail-price">$0.00</div>
+                <p class="detail-desc" id="detail-description">Product detailed descriptions go here.</p>
+                
+                <div class="detail-options">
+                    <div class="option-group">
+                        <span class="option-title">Key Highlights:</span>
+                        <ul id="detail-features-list" style="margin-left: 20px; color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">
+                            <!-- Bullet points -->
+                        </ul>
+                    </div>
+
+                    <div class="option-group" style="display:flex; align-items:center; gap: 16px; margin-top:24px;">
+                        <span class="option-title" style="margin-bottom:0;">Quantity:</span>
+                        <div class="qty-control">
+                            <button class="qty-btn" id="qty-minus" aria-label="Decrease Quantity">-</button>
+                            <input type="text" class="qty-input" id="product-qty" value="1" readonly>
+                            <button class="qty-btn" id="qty-plus" aria-label="Increase Quantity">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="buy-actions">
+                    <button class="btn btn-primary btn-buy-now" id="btn-buy-now">Buy It Now</button>
+                    <button class="btn btn-secondary btn-detail-cart" id="btn-add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Dynamic Specs and Reviews Tabs Section -->
+        <section class="detail-tabs-container" aria-label="Product Specifications & Reviews">
+            <nav class="tabs-nav" aria-label="Tabbed Information Navigation">
+                <button class="tab-btn active" id="tab-specs-btn">Specifications</button>
+                <button class="tab-btn" id="tab-reviews-btn">Reviews</button>
+            </nav>
+
+            <!-- Tab content: Specs -->
+            <div class="tab-content active" id="specs-content">
+                <table class="specs-table glass-panel">
+                    <tbody id="specs-table-tbody">
+                        <!-- Populated dynamically via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Tab content: Reviews -->
+            <div class="tab-content" id="reviews-content">
+                <div class="reviews-grid">
+                    <!-- Left: average score -->
+                    <div class="reviews-summary glass-panel">
+                        <div class="summary-score" id="reviews-summary-score">5.0</div>
+                        <div class="summary-stars" id="reviews-summary-stars">★★★★★</div>
+                        <div class="summary-total" id="reviews-summary-total">Based on 0 reviews</div>
+                        
+                        <!-- Write review form -->
+                        <div class="review-form-box">
+                            <h4>Write a Review</h4>
+                            <div class="star-rating-input" id="star-rating-input">
+                                <span class="selected" data-value="1">★</span>
+                                <span class="selected" data-value="2">★</span>
+                                <span class="selected" data-value="3">★</span>
+                                <span class="selected" data-value="4">★</span>
+                                <span class="selected" data-value="5">★</span>
+                            </div>
+                            <input type="text" id="review-author" placeholder="Your Name" required>
+                            <textarea id="review-text" rows="4" placeholder="Share your experience with this product..." required></textarea>
+                            <button class="btn btn-primary" id="submit-review-btn" style="width:100%; padding:10px 0; font-size:0.85rem;">Submit Review</button>
+                        </div>
+                    </div>
+
+                    <!-- Right: individual list -->
+                    <div class="review-list" id="product-reviews-list">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Suggested Items Grid -->
+        <section class="suggested-products-section" aria-label="Suggested Products Grid" style="margin-bottom: 5rem;">
+            <div class="section-title-wrap">
+                <div>
+                    <h2 class="section-title">Suggested Products</h2>
+                    <p class="section-subtitle">Related high-quality accessories you might like</p>
+                </div>
+            </div>
+            <div class="product-grid" id="suggested-products-grid">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo-text">OctaGone</span>
+                    <p>High-end mobile accessories and electronic accessories designed for digital creators, professionals, and daily adventurers. Engineered with precision.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" title="Facebook">FB</a>
+                        <a href="#" class="social-link" title="Instagram">IG</a>
+                        <a href="#" class="social-link" title="Twitter">TW</a>
+                        <a href="#" class="social-link" title="YouTube">YT</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop Catalog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="shop.html">Chargers & Power</a></li>
+                        <li><a href="shop.html">Audio Gear</a></li>
+                        <li><a href="shop.html">Smart Wearables</a></li>
+                        <li><a href="shop.html">Cases & Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            <span>+94 77 123 4567</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            <span>support@octagone.lk</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span>Colombo, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 OctaGone Electronics. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal JS Logic Link -->
+    <script src="app.js"></script>
+</body>
+</html>
